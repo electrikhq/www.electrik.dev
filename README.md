@@ -60,3 +60,7 @@ Legacy Slate doc URLs redirect to slate.electrik.dev.
 GitHub: [electrikhq/www.electrik.dev](https://github.com/electrikhq/www.electrik.dev)
 
 Work on **`master` only**.
+
+---
+
+Built and maintained by [Quick Brown Fox](https://quickbrownfox.io).
